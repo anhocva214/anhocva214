@@ -1,0 +1,44 @@
+<svg width="1200" height="68" viewBox="0 0 1200 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hudBg" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f1a"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b0f1a"/>
+    </linearGradient>
+    <linearGradient id="hudBorder" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes blinkDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .dot { animation: blinkDot 2s ease-in-out infinite; }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="66" rx="12" fill="url(#hudBg)" stroke="url(#hudBorder)" stroke-width="1.2"/>
+
+  <!-- Item 1 -->
+  <circle class="dot" cx="28" cy="34" r="4.5" fill="#4ade80"/>
+  <text x="44" y="28" fill="#64748b" font-size="10.5" font-weight="600" letter-spacing="0.8" class="mono">STATUS</text>
+  <text x="44" y="47" fill="#e2e8f0" font-size="13" font-weight="600" class="mono">Shipping &amp; Learning</text>
+
+  <line x1="275" y1="16" x2="275" y2="52" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Item 2 -->
+  <text x="300" y="28" fill="#64748b" font-size="10.5" font-weight="600" letter-spacing="0.8" class="mono">LOCATION</text>
+  <text x="300" y="47" fill="#7dd3fc" font-size="13" font-weight="600" class="mono">Ho Chi Minh City, VN (UTC+7)</text>
+
+  <line x1="595" y1="16" x2="595" y2="52" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Item 3 -->
+  <text x="620" y="28" fill="#64748b" font-size="10.5" font-weight="600" letter-spacing="0.8" class="mono">CURRENT FOCUS</text>
+  <text x="620" y="47" fill="#c084fc" font-size="13" font-weight="600" class="mono">AI Agents · System Design · Cloud</text>
+
+  <line x1="945" y1="16" x2="945" y2="52" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Item 4 -->
+  <text x="970" y="28" fill="#64748b" font-size="10.5" font-weight="600" letter-spacing="0.8" class="mono">EDUCATION</text>
+  <text x="970" y="47" fill="#6ee7b7" font-size="13" font-weight="600" class="mono">VNUHCM - HCMUS</text>
+</svg>

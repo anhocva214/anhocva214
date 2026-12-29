@@ -1,0 +1,45 @@
+name: Update Executive Telemetry Dashboard
+
+on:
+  schedule:
+    # Sync daily at 01:00 UTC+7 (18:00 UTC)
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - ".github/scripts/generate-telemetry.mjs"
+      - ".github/workflows/telemetry.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate Executive Telemetry SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node .github/scripts/generate-telemetry.mjs
+
+      - name: Commit & Push updated telemetry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry-dashboard.svg
+          if git diff --cached --quiet; then
+            echo "No telemetry changes"
+          else
+            git commit -m "chore: sync engineering telemetry dashboard"
+            git push
+          fi

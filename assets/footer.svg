@@ -1,0 +1,61 @@
+<svg width="1200" height="110" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0e1a"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#2ac3de" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="footerBorder" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#2ac3de" stop-opacity="0.4"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="1198" height="108" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    @keyframes waveMove1 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-35px); }
+    }
+    @keyframes waveMove2 {
+      0%, 100% { transform: translateX(-25px); }
+      50% { transform: translateX(25px); }
+    }
+    .w1 { animation: waveMove1 8s ease-in-out infinite; }
+    .w2 { animation: waveMove2 11s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="1200" height="110" fill="url(#footerBg)"/>
+
+    <!-- Animated Waves -->
+    <path class="w2" d="M-60 66 C 180 28, 380 98, 620 58 C 860 18, 1040 88, 1280 50 L 1280 120 L -60 120 Z" fill="url(#waveGrad2)"/>
+    <path class="w1" d="M-60 76 C 200 44, 420 104, 660 68 C 900 32, 1080 94, 1280 64 L 1280 120 L -60 120 Z" fill="url(#waveGrad1)"/>
+
+    <!-- Footer Text -->
+    <text x="600" y="54" text-anchor="middle" fill="#e2e8f0" font-size="14.5" font-weight="600" letter-spacing="0.4" class="mono">
+      ⚡ Crafted by Ho An (@anhocva214)  •  Let's build something extraordinary
+    </text>
+    <text x="600" y="78" text-anchor="middle" fill="#94a3b8" font-size="12" class="mono">
+      anho.dev  |  VNUHCM - University of Science
+    </text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="108" rx="14" stroke="url(#footerBorder)" stroke-width="1.2"/>
+</svg>

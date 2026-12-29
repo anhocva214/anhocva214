@@ -1,0 +1,184 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Main Background Gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0e1a"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+
+    <!-- Border Gradient -->
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#2ac3de" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <!-- Title Text Gradient -->
+    <linearGradient id="titleGrad" x1="60" y1="110" x2="520" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+
+    <!-- Accent Line Gradient -->
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="75%" stop-color="#2ac3de"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ambient Glow Orbs -->
+    <radialGradient id="orbCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbPurple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle Tech Grid Pattern -->
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#7aa2f7" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+
+    <!-- Clip Path for Rounded Card -->
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.75; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; r: 4; }
+      50% { opacity: 0.45; r: 5; }
+    }
+    .orb-1 {
+      animation: pulseGlow 7s ease-in-out infinite;
+      transform-origin: 220px 80px;
+    }
+    .orb-2 {
+      animation: pulseGlow 9s ease-in-out infinite reverse;
+      transform-origin: 960px 250px;
+    }
+    .cursor {
+      animation: blink 1.1s step-end infinite;
+    }
+    .code-card {
+      animation: floatCard 6s ease-in-out infinite;
+    }
+    .status-dot {
+      animation: pulseDot 2.2s ease-in-out infinite;
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)"/>
+
+    <!-- Tech Grid Overlay -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#gridPattern)"/>
+
+    <!-- Glowing Ambient Orbs -->
+    <circle class="orb-1" cx="220" cy="80" r="260" fill="url(#orbCyan)"/>
+    <circle class="orb-2" cx="960" cy="250" r="280" fill="url(#orbPurple)"/>
+
+    <!-- Top Terminal Bar -->
+    <rect x="0" y="0" width="1200" height="44" fill="#0b0f1a" fill-opacity="0.72"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- macOS Traffic Lights -->
+    <circle cx="28" cy="22" r="6" fill="#ff5f56"/>
+    <circle cx="48" cy="22" r="6" fill="#ffbd2e"/>
+    <circle cx="68" cy="22" r="6" fill="#27c93f"/>
+
+    <!-- Window Title -->
+    <text x="96" y="26" fill="#64748b" font-size="13" class="mono">anho@dev — ~/anhocva214 — zsh</text>
+
+    <!-- Live Status Pill -->
+    <rect x="978" y="10" width="196" height="24" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <circle class="status-dot" cx="996" cy="22" r="4" fill="#4ade80"/>
+    <text x="1010" y="26" fill="#94a3b8" font-size="11.5" font-weight="600" letter-spacing="0.8" class="mono">OPEN TO COLLAB</text>
+
+    <!-- Left Hero Content -->
+    <g transform="translate(56, 86)">
+      <!-- Eyebrow -->
+      <rect x="0" y="0" width="194" height="26" rx="6" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="14" y="17" fill="#38bdf8" font-size="12.5" font-weight="600" letter-spacing="1" class="mono">&gt;_ HELLO_WORLD.SH</text>
+
+      <!-- Main Name -->
+      <text x="0" y="92" fill="url(#titleGrad)" font-size="62" font-weight="800" letter-spacing="-1.5" class="sans">Ho An</text>
+      <text x="206" y="88" fill="#64748b" font-size="22" font-weight="500" class="mono">@anhocva214</text>
+
+      <!-- Role Tagline -->
+      <text x="2" y="130" fill="#cbd5e1" font-size="19" font-weight="500" class="sans">
+        Full-Stack Developer  <tspan fill="#38bdf8">•</tspan>  Mobile Engineer  <tspan fill="#a855f7">•</tspan>  AI / ML Explorer
+      </text>
+
+      <!-- Terminal Command Bar -->
+      <rect x="0" y="152" width="600" height="38" rx="8" fill="#090d16" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+      <text x="16" y="176" fill="#4ade80" font-size="13.5" font-weight="600" class="mono">$</text>
+      <text x="32" y="176" fill="#94a3b8" font-size="13.5" class="mono">stack --core <tspan fill="#7aa2f7">"TypeScript · Next.js · Node.js · Python · AI"</tspan></text>
+      <rect class="cursor" x="546" y="163" width="8" height="16" rx="1.5" fill="#38bdf8"/>
+    </g>
+
+    <!-- Right Floating Glassmorphism Code Card -->
+    <g class="code-card" transform="translate(720, 76)">
+      <!-- Card Shadow/Glow -->
+      <rect x="4" y="8" width="424" height="196" rx="14" fill="#000000" fill-opacity="0.4"/>
+      <!-- Card Surface -->
+      <rect x="0" y="0" width="424" height="196" rx="14" fill="#0f172a" fill-opacity="0.82" stroke="#334155" stroke-width="1.2"/>
+      <!-- Mini Header -->
+      <rect x="0" y="0" width="424" height="32" rx="14" fill="#1e293b" fill-opacity="0.55"/>
+      <rect x="0" y="18" width="424" height="14" fill="#1e293b" fill-opacity="0.55"/>
+      <text x="16" y="21" fill="#94a3b8" font-size="12" class="mono">profile.ts</text>
+      <text x="364" y="21" fill="#38bdf8" font-size="11" class="mono">TS 5.x</text>
+
+      <!-- Syntax Highlighted Code -->
+      <text x="18" y="60" fill="#475569" font-size="13" class="mono">01</text>
+      <text x="48" y="60" fill="#bb9af7" font-size="13.5" class="mono">const <tspan fill="#7aa2f7">anho</tspan><tspan fill="#94a3b8"> = {</tspan></text>
+
+      <text x="18" y="84" fill="#475569" font-size="13" class="mono">02</text>
+      <text x="64" y="84" fill="#7dcfff" font-size="13.5" class="mono">campus<tspan fill="#94a3b8">: </tspan><tspan fill="#9ece6a">"VNUHCM - HCMUS"</tspan><tspan fill="#94a3b8">,</tspan></text>
+
+      <text x="18" y="108" fill="#475569" font-size="13" class="mono">03</text>
+      <text x="64" y="108" fill="#7dcfff" font-size="13.5" class="mono">focus<tspan fill="#94a3b8">: [</tspan><tspan fill="#9ece6a">"Web"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#9ece6a">"Mobile"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#9ece6a">"AI/ML"</tspan><tspan fill="#94a3b8">],</tspan></text>
+
+      <text x="18" y="132" fill="#475569" font-size="13" class="mono">04</text>
+      <text x="64" y="132" fill="#7dcfff" font-size="13.5" class="mono">site<tspan fill="#94a3b8">: </tspan><tspan fill="#e0af68">"https://anho.dev"</tspan><tspan fill="#94a3b8">,</tspan></text>
+
+      <text x="18" y="156" fill="#475569" font-size="13" class="mono">05</text>
+      <text x="64" y="156" fill="#7dcfff" font-size="13.5" class="mono">motto<tspan fill="#94a3b8">: </tspan><tspan fill="#9ece6a">"Build fast. Learn faster."</tspan></text>
+
+      <text x="18" y="180" fill="#475569" font-size="13" class="mono">06</text>
+      <text x="48" y="180" fill="#94a3b8" font-size="13.5" class="mono">};</text>
+    </g>
+
+    <!-- Bottom Glowing Neon Divider -->
+    <rect x="0" y="316" width="1200" height="4" fill="url(#accentLine)"/>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="18" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,129 @@
+<svg width="1200" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b0f19"/>
+    </linearGradient>
+    <linearGradient id="cyanBorder" x1="0" y1="0" x2="386" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="purpleBorder" x1="0" y1="0" x2="386" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="emeraldBorder" x1="0" y1="0" x2="386" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.8"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.15" cy="0.1" r="0.7">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="0.15" cy="0.1" r="0.7">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0.15" cy="0.1" r="0.7">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes barPulse {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+    .pulse { animation: barPulse 3s ease-in-out infinite; }
+  </style>
+
+  <!-- CARD 1: FULL-STACK WEB -->
+  <g transform="translate(0, 5)">
+    <rect width="386" height="220" rx="16" fill="url(#cardBg)" stroke="url(#cyanBorder)" stroke-width="1.3"/>
+    <rect width="386" height="220" rx="16" fill="url(#glowCyan)"/>
+    <!-- Icon Badge -->
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <path d="M38 40 L32 46 L38 52 M54 40 L60 46 L54 52 M48 38 L44 54" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Tag -->
+    <text x="362" y="42" text-anchor="end" fill="#38bdf8" font-size="11" font-weight="600" class="mono">01 / WEB</text>
+    <!-- Title -->
+    <text x="24" y="98" fill="#f8fafc" font-size="19" font-weight="700" class="sans">Full-Stack Web Systems</text>
+    <!-- Description -->
+    <text x="24" y="124" fill="#94a3b8" font-size="13" class="sans">Building fast, resilient web apps with clean</text>
+    <text x="24" y="143" fill="#94a3b8" font-size="13" class="sans">architecture, real-time APIs &amp; modern UI.</text>
+    <!-- Tech Pills -->
+    <rect x="24" y="166" width="76" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="62" y="182" text-anchor="middle" fill="#7dd3fc" font-size="11" class="mono">Next.js</text>
+    <rect x="108" y="166" width="88" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="152" y="182" text-anchor="middle" fill="#7dd3fc" font-size="11" class="mono">TypeScript</text>
+    <rect x="204" y="166" width="72" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="240" y="182" text-anchor="middle" fill="#7dd3fc" font-size="11" class="mono">NestJS</text>
+    <rect x="284" y="166" width="78" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="323" y="182" text-anchor="middle" fill="#7dd3fc" font-size="11" class="mono">Tailwind</text>
+    <!-- Bottom Bar -->
+    <rect class="pulse" x="24" y="204" width="338" height="3" rx="1.5" fill="#38bdf8" fill-opacity="0.55"/>
+  </g>
+
+  <!-- CARD 2: MOBILE ENGINEERING -->
+  <g transform="translate(407, 5)">
+    <rect width="386" height="220" rx="16" fill="url(#cardBg)" stroke="url(#purpleBorder)" stroke-width="1.3"/>
+    <rect width="386" height="220" rx="16" fill="url(#glowPurple)"/>
+    <!-- Icon Badge -->
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.4"/>
+    <rect x="38" y="34" width="16" height="24" rx="3" stroke="#c084fc" stroke-width="2.1"/>
+    <circle cx="46" cy="53" r="1.4" fill="#c084fc"/>
+    <!-- Tag -->
+    <text x="362" y="42" text-anchor="end" fill="#c084fc" font-size="11" font-weight="600" class="mono">02 / MOBILE</text>
+    <!-- Title -->
+    <text x="24" y="98" fill="#f8fafc" font-size="19" font-weight="700" class="sans">Cross-Platform Mobile</text>
+    <!-- Description -->
+    <text x="24" y="124" fill="#94a3b8" font-size="13" class="sans">Crafting smooth, native-feel iOS &amp; Android</text>
+    <text x="24" y="143" fill="#94a3b8" font-size="13" class="sans">experiences with fluid state &amp; animations.</text>
+    <!-- Tech Pills -->
+    <rect x="24" y="166" width="104" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="76" y="182" text-anchor="middle" fill="#d8b4fe" font-size="11" class="mono">React Native</text>
+    <rect x="136" y="166" width="60" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="166" y="182" text-anchor="middle" fill="#d8b4fe" font-size="11" class="mono">Expo</text>
+    <rect x="204" y="166" width="68" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="238" y="182" text-anchor="middle" fill="#d8b4fe" font-size="11" class="mono">Redux</text>
+    <rect x="280" y="166" width="82" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="321" y="182" text-anchor="middle" fill="#d8b4fe" font-size="11" class="mono">Firebase</text>
+    <!-- Bottom Bar -->
+    <rect class="pulse" x="24" y="204" width="338" height="3" rx="1.5" fill="#a855f7" fill-opacity="0.55"/>
+  </g>
+
+  <!-- CARD 3: AI / ML & CLOUD -->
+  <g transform="translate(814, 5)">
+    <rect width="386" height="220" rx="16" fill="url(#cardBg)" stroke="url(#emeraldBorder)" stroke-width="1.3"/>
+    <rect width="386" height="220" rx="16" fill="url(#glowEmerald)"/>
+    <!-- Icon Badge -->
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.4"/>
+    <circle cx="46" cy="46" r="5" stroke="#34d399" stroke-width="2"/>
+    <circle cx="35" cy="38" r="2.2" fill="#34d399"/>
+    <circle cx="57" cy="38" r="2.2" fill="#34d399"/>
+    <circle cx="35" cy="54" r="2.2" fill="#34d399"/>
+    <circle cx="57" cy="54" r="2.2" fill="#34d399"/>
+    <path d="M37 39 L42 43 M55 39 L50 43 M37 53 L42 49 M55 53 L50 49" stroke="#34d399" stroke-width="1.6"/>
+    <!-- Tag -->
+    <text x="362" y="42" text-anchor="end" fill="#34d399" font-size="11" font-weight="600" class="mono">03 / AI &amp; CLOUD</text>
+    <!-- Title -->
+    <text x="24" y="98" fill="#f8fafc" font-size="19" font-weight="700" class="sans">AI / ML &amp; Cloud-Native</text>
+    <!-- Description -->
+    <text x="24" y="124" fill="#94a3b8" font-size="13" class="sans">Exploring Deep Learning, LLMs, RAG pipelines</text>
+    <text x="24" y="143" fill="#94a3b8" font-size="13" class="sans">&amp; containerized cloud deployments.</text>
+    <!-- Tech Pills -->
+    <rect x="24" y="166" width="76" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="62" y="182" text-anchor="middle" fill="#6ee7b7" font-size="11" class="mono">PyTorch</text>
+    <rect x="108" y="166" width="84" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="150" y="182" text-anchor="middle" fill="#6ee7b7" font-size="11" class="mono">LLMs / RAG</text>
+    <rect x="200" y="166" width="74" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="237" y="182" text-anchor="middle" fill="#6ee7b7" font-size="11" class="mono">Docker</text>
+    <rect x="282" y="166" width="80" height="24" rx="6" fill="#0f172a" stroke="#1e293b"/>
+    <text x="322" y="182" text-anchor="middle" fill="#6ee7b7" font-size="11" class="mono">AWS / CI</text>
+    <!-- Bottom Bar -->
+    <rect class="pulse" x="24" y="204" width="338" height="3" rx="1.5" fill="#34d399" fill-opacity="0.55"/>
+  </g>
+</svg>
